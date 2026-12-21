@@ -1,0 +1,16 @@
+
+langchain
+langchain-core
+langchain-openai
+langgraph
+langchain-tavily
+tavily-python
+beautifulsoup4
+requests
+lxml
+python-dotenv
+pydantic
+tiktoken
+fastapi
+rich
+uvicorn[standard]
